@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Xcode user & build state
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+DerivedData/
+build/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+Package.resolved
+
+# Local convenience symlink (points to DerivedData build output)
+/mm
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
